@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>IronDart.Sdk</RootNamespace>
+    <AssemblyName>IronDart.Sdk</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Description>Dart SDK integration for IronDart - provides CFE invocation and SDK library access</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IronDart.Kernel\IronDart.Kernel.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>IronDart.Kernel</RootNamespace>
+    <AssemblyName>IronDart.Kernel</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    
+    <!-- Package metadata -->
+    <PackageId>IronDart.Kernel</PackageId>
+    <Version>0.1.0-alpha</Version>
+    <Authors>IronDart Contributors</Authors>
+    <Description>Dart Kernel binary reader for IronDart - deserializes .dill files into AST</Description>
+    <PackageTags>dart;kernel;compiler;irondart</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/user/IronDart</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/user/IronDart</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="IronDart.Backend" />
+    <InternalsVisibleTo Include="IronDart.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+[submodule "external/dart-sdk"]
+	path = external/dart-sdk
+	url = https://github.com/dart-lang/sdk.git
+	branch = main
+[submodule "external/flutter"]
+	path = external/flutter
+	url = https://github.com/flutter/flutter.git
+	branch = stable

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>IronDart.Runtime</RootNamespace>
+    <AssemblyName>IronDart.Runtime</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Description>IronDart Runtime - Native bridges for external Dart functions</Description>
+    <Authors>IronDart Contributors</Authors>
+    <PackageTags>dart;flutter;dotnet;runtime</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IronDart.Kernel\IronDart.Kernel.csproj" />
+  </ItemGroup>
+
+</Project>

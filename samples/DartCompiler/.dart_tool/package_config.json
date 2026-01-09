@@ -1,0 +1,16 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "dart_analyzer",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.9.2",
+  "flutterRoot": "file:///opt/homebrew/share/flutter",
+  "flutterVersion": "3.35.7",
+  "pubCache": "file:///Users/wieslawsoltes/.pub-cache"
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>IronDart.Flutter</RootNamespace>
+    <AssemblyName>IronDart.Flutter</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Description>IronDart Flutter - Flutter engine embedder via P/Invoke</Description>
+    <Authors>IronDart Contributors</Authors>
+    <PackageTags>dart;flutter;dotnet;embedder</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IronDart.Runtime\IronDart.Runtime.csproj" />
+  </ItemGroup>
+
+</Project>

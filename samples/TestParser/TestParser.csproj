@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/IronDart.Kernel/IronDart.Kernel.csproj" />
+    <ProjectReference Include="../../src/IronDart.Backend/IronDart.Backend.csproj" />
+  </ItemGroup>
+</Project>

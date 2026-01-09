@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "dart_analyzer"
+  ],
+  "packages": [
+    {
+      "name": "dart_analyzer",
+      "version": "0.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
